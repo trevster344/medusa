@@ -1,5 +1,13 @@
 # @medusajs/query
 
+## 2.23.3
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @medusajs/utils@2.23.3
+  - @medusajs/deps@2.23.3
+
 ## 2.23.2
 
 ### Patch Changes

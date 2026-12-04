@@ -1,5 +1,12 @@
 # @medusajs/payment-stripe
 
+## 2.23.3
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @medusajs/framework@2.23.3
+
 ## 2.23.2
 
 ### Patch Changes

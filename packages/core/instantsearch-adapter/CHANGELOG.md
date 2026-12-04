@@ -1,5 +1,7 @@
 # @medusajs/instantsearch-adapter
 
+## 2.23.3
+
 ## 2.23.2
 
 ## 2.23.1

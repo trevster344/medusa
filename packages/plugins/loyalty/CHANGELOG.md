@@ -1,5 +1,19 @@
 # @medusajs/loyalty-plugin
 
+## 2.23.3
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @medusajs/medusa@2.23.3
+  - @medusajs/test-utils@2.23.3
+  - @medusajs/admin-sdk@2.23.3
+  - @medusajs/dashboard@2.23.3
+  - @medusajs/cli@2.23.3
+  - @medusajs/framework@2.23.3
+  - @medusajs/icons@2.23.3
+  - @medusajs/ui@4.3.3
+
 ## 2.23.2
 
 ### Patch Changes

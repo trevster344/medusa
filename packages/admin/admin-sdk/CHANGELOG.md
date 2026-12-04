@@ -1,5 +1,12 @@
 # @medusajs/admin-sdk
 
+## 2.23.3
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @medusajs/admin-shared@2.23.3
+
 ## 2.23.2
 
 ### Patch Changes

@@ -1,5 +1,14 @@
 # @medusajs/core-flows
 
+## 2.23.3
+
+### Patch Changes
+
+- [#17255](https://github.com/medusajs/medusa/pull/17255) [`ccb098b`](https://github.com/medusajs/medusa/commit/ccb098bb6606fb46cf9f0c5ac46797f52ffca1ed) Thanks [@kenny-ish](https://github.com/kenny-ish)! - fix(core-flows): restore the previous prices when updatePriceSetsStep is compensated
+
+- Updated dependencies []:
+  - @medusajs/framework@2.23.3
+
 ## 2.23.2
 
 ### Patch Changes

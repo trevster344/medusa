@@ -1,5 +1,13 @@
 # @medusajs/oas-cli
 
+## 2.23.3
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @medusajs/medusa@2.23.3
+  - @medusajs/utils@2.23.3
+
 ## 2.23.2
 
 ### Patch Changes

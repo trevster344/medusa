@@ -1,5 +1,71 @@
 # Change Log
 
+## 2.23.3
+
+### Patch Changes
+
+- Updated dependencies [[`ccb098b`](https://github.com/medusajs/medusa/commit/ccb098bb6606fb46cf9f0c5ac46797f52ffca1ed)]:
+  - @medusajs/core-flows@2.23.3
+  - @medusajs/analytics@2.23.3
+  - @medusajs/api-key@2.23.3
+  - @medusajs/audit@2.23.3
+  - @medusajs/auth@2.23.3
+  - @medusajs/caching@2.23.3
+  - @medusajs/cart@2.23.3
+  - @medusajs/currency@2.23.3
+  - @medusajs/customer@2.23.3
+  - @medusajs/file@2.23.3
+  - @medusajs/fulfillment@2.23.3
+  - @medusajs/index@2.23.3
+  - @medusajs/inventory@2.23.3
+  - @medusajs/link-modules@2.23.3
+  - @medusajs/locking@2.23.3
+  - @medusajs/notification@2.23.3
+  - @medusajs/order@2.23.3
+  - @medusajs/payment@2.23.3
+  - @medusajs/pricing@2.23.3
+  - @medusajs/product@2.23.3
+  - @medusajs/promotion@2.23.3
+  - @medusajs/search-postgres@2.23.3
+  - @medusajs/rbac@2.23.3
+  - @medusajs/region@2.23.3
+  - @medusajs/sales-channel@2.23.3
+  - @medusajs/search@2.23.3
+  - @medusajs/settings@2.23.3
+  - @medusajs/stock-location@2.23.3
+  - @medusajs/store@2.23.3
+  - @medusajs/tax@2.23.3
+  - @medusajs/translation@2.23.3
+  - @medusajs/user@2.23.3
+  - @medusajs/workflow-engine-inmemory@2.23.3
+  - @medusajs/workflow-engine-redis@2.23.3
+  - @medusajs/cloud@2.23.3
+  - @medusajs/draft-order@2.23.3
+  - @medusajs/admin-bundler@2.23.3
+  - @medusajs/bundler@2.23.3
+  - @medusajs/framework@2.23.3
+  - @medusajs/telemetry@2.23.3
+  - @medusajs/cache-inmemory@2.23.3
+  - @medusajs/cache-redis@2.23.3
+  - @medusajs/event-bus-local@2.23.3
+  - @medusajs/event-bus-redis@2.23.3
+  - @medusajs/analytics-local@2.23.3
+  - @medusajs/analytics-posthog@2.23.3
+  - @medusajs/auth-emailpass@2.23.3
+  - @medusajs/auth-github@2.23.3
+  - @medusajs/auth-google@2.23.3
+  - @medusajs/auth-oidc@2.23.3
+  - @medusajs/caching-redis@2.23.3
+  - @medusajs/file-local@2.23.3
+  - @medusajs/file-s3@2.23.3
+  - @medusajs/fulfillment-manual@2.23.3
+  - @medusajs/locking-postgres@2.23.3
+  - @medusajs/locking-redis@2.23.3
+  - @medusajs/notification-local@2.23.3
+  - @medusajs/notification-sendgrid@2.23.3
+  - @medusajs/payment-adyen@2.23.3
+  - @medusajs/payment-stripe@2.23.3
+
 ## 2.23.2
 
 ### Patch Changes
